@@ -22,7 +22,7 @@ Ordered by architectural weight for maintainability, data integrity, and scalabl
 ## The Deliverable
 
 ### 1. Ranking and Lookups Built for Scale
-A linear scan over 5,654 fields requires up to 5,654 checks—and up to one million after national expansion. Sorting once with recursive merge sort ($O(n \log n)$) ranks top harvests (`[2.2088, 1.2776, 1.0699]`) and enables binary search to locate Field `30629` (`Annual_yield = 1.0699`) by halving the search space in ~13 comparisons today and ~20 comparisons at one million records.
+A lineaar scan over 5,654 fields requires up to 5,654 checks—and up to one million after national expansion. Sorting once with recursive merge sort ($O(n \log n)$) ranks top harvests (`[2.2088, 1.2776, 1.0699]`) and enables binary search to locate Field `30629` (`Annual_yield = 1.0699`) by halving the search space in ~13 comparisons today and ~20 comparisons at one million records.
 
 ![Recursive merge sort and binary search scaling across survey records](images/01-binary-search-merge-sort.png)
 
